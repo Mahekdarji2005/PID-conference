@@ -35,11 +35,11 @@ export default function Navbar() {
       >
         <i className="fa-solid fa-bars"></i>
       </button>
-      <ul className={`nav-links ${navActive ? "active" : ""}`} id="navLinks">
+      <ul className={navActive ? "nav-links active" : "nav-links"} id="navLinks">
         <li>
           <Link
             href="/#about"
-            className={pathname === "/" ? "active" : ""}
+            className={pathname === "/" ? "active" : undefined}
             onClick={closeNav}
           >
             About
@@ -48,7 +48,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/tracks"
-            className={pathname === "/tracks" || pathname === "/track-detail" ? "active" : ""}
+            className={pathname === "/tracks" || pathname === "/track-detail" ? "active" : undefined}
             onClick={closeNav}
           >
             Tracks & Panels
@@ -57,7 +57,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/speakers"
-            className={pathname === "/speakers" ? "active" : ""}
+            className={pathname === "/speakers" ? "active" : undefined}
             onClick={closeNav}
           >
             Speakers
@@ -66,7 +66,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/hosts"
-            className={pathname === "/hosts" ? "active" : ""}
+            className={pathname === "/hosts" ? "active" : undefined}
             onClick={closeNav}
           >
             The Hosts
@@ -75,7 +75,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/schedule"
-            className={pathname === "/schedule" ? "active" : ""}
+            className={pathname === "/schedule" ? "active" : undefined}
             onClick={closeNav}
           >
             Schedule
@@ -84,7 +84,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/important-dates"
-            className={pathname === "/important-dates" ? "active" : ""}
+            className={pathname === "/important-dates" ? "active" : undefined}
             onClick={closeNav}
           >
             Important Dates
@@ -93,7 +93,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/venue"
-            className={pathname === "/venue" ? "active" : ""}
+            className={pathname === "/venue" ? "active" : undefined}
             onClick={closeNav}
           >
             Venue
@@ -102,7 +102,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/call-for-papers"
-            className={pathname === "/call-for-papers" ? "active" : ""}
+            className={pathname === "/call-for-papers" ? "active" : undefined}
             onClick={closeNav}
           >
             Call for Papers
@@ -111,7 +111,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/publishing-ethics"
-            className={pathname === "/publishing-ethics" ? "active" : ""}
+            className={pathname === "/publishing-ethics" ? "active" : undefined}
             onClick={closeNav}
           >
             Publishing Ethics
@@ -120,7 +120,7 @@ export default function Navbar() {
         <li>
           <Link
             href="/contact"
-            className={pathname === "/contact" ? "active" : ""}
+            className={pathname === "/contact" ? "active" : undefined}
             onClick={closeNav}
           >
             Contact

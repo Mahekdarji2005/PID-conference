@@ -106,7 +106,7 @@ function TrackDetailContent() {
           <div className="cta-submit-box">
             <div className="cta-submit-info">
               <h3>Ready to Submit to Track {track.number}?</h3>
-              <p>Submit your 250-word abstract by 15 November 2026 for double-blind peer review.</p>
+              <p>Submit your 250-word abstract by 15 November 2026 (Extended till 15 December 2026) for double-blind peer review.</p>
             </div>
             <Link href="/call-for-papers#submit-options" className="btn-submit-action">
               SUBMIT ABSTRACT <i className="fa-solid fa-paper-plane"></i>
