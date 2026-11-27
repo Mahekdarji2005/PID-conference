@@ -167,7 +167,7 @@ export default function RegisterPage() {
               <tr>
                 <td>Professional</td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 3,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -175,7 +175,7 @@ export default function RegisterPage() {
                   </a>
                 </td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 3,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -186,7 +186,7 @@ export default function RegisterPage() {
               <tr>
                 <td>Academic</td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 2,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -194,7 +194,7 @@ export default function RegisterPage() {
                   </a>
                 </td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 2,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -205,7 +205,7 @@ export default function RegisterPage() {
               <tr>
                 <td>Student</td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 1,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -213,7 +213,7 @@ export default function RegisterPage() {
                   </a>
                 </td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">INR 1,000</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -224,7 +224,7 @@ export default function RegisterPage() {
               <tr>
                 <td>International (Professional or Student)</td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">USD 50</div>
                       <div className="flip-btn-back">Pay Now</div>
@@ -232,7 +232,7 @@ export default function RegisterPage() {
                   </a>
                 </td>
                 <td>
-                  <a href="#" className="flip-btn-container">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWuOGgt2rg5WbAX5fkOVeyC5WwDRSRsdpnhHYa3I_aS2PpTg/viewform?usp=dialog" className="flip-btn-container">
                     <div className="flip-btn-inner">
                       <div className="flip-btn-front">USD 50</div>
                       <div className="flip-btn-back">Pay Now</div>
